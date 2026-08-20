@@ -1,22 +1,42 @@
-## Hi there 👋
-- 🔭 I’m currently working on Web Development Project
-- 🌱 I’m currently learning React.js
-- 👯 I’m looking to collaborate on Web Development Project
-- 🤔 I’m looking for help with Web Development
-- 💬 Ask me about Web Development
-- ⚡ Fun fact: I Love Code
+# Alamgir Alam
 
-About Me
+Senior Laravel Developer
+PHP · Laravel · Livewire · Filament · AWS
 
-I’m a Laravel Developer with 9 years of experience building secure, scalable, and high-performance web applications using PHP, Laravel, Livewire, Filament, Python, FastAPI.
+## About
 
-I specialize in developing RESTful APIs for web and mobile applications, integrating third-party services such as payment gateways and CRM platforms, and managing production deployments on AWS, including EC2 and S3.
+10+ years of experience building secure and scalable
+web applications, APIs, and enterprise platforms.
 
-I’m also an open-source contributor, having developed and published Filament plugins on Packagist and the official Filament Plugins Directory.
+## Resume
 
-With strong experience in end-to-end project ownership, I have worked as a single point of contact for enterprise clients, handling requirements, architecture, development, testing, deployment, and ongoing support.
+Senior Laravel Developer
+Team Lead
+10+ Years Experience
 
-I’m passionate about writing clean, maintainable code, solving complex technical challenges, and building reliable solutions that deliver real business value.
+## Portfolio
+
+- Laravel Enterprise Applications
+- REST APIs
+- Filament Admin Panels
+- Mobile Application APIs
+- AWS Applications
+- Open Source Filament Plugins
+
+## Services
+
+- Laravel Development
+- API Development
+- Filament Development
+- Livewire Development
+- AWS Deployment
+- Third-party API Integration
+
+## Contact Me
+
+Email: ...
+LinkedIn: ...
+GitHub: ...
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/alamgir.alam.1441810) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/alamgiralam_14) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/alamgir-alam-b074a7142) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:coolalam8414@gmail.com) 
